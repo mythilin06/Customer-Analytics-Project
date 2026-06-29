@@ -1,0 +1,9 @@
+data/seed-manifest.json
+node_modules/
+uploads/*
+!uploads/.gitkeep
+.env
+__pycache__/
+*.pyc
+.python-venv/
+venv/
